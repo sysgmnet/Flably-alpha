@@ -1,0 +1,79 @@
+# Flably sprite pack
+name = Pack_1
+atlas = ../high/Flably-assets-pack_1_high.png
+pxPerUnit = 50
+tags = Basic, Decor, Outline, Checkered, Brick, Parts, Symbols, Square, Triangle, Half
+
+# sprite <order> <x> <y> <w> <h> <type> <tags>
+sprite 1 80 80 500 500 Square Square,Basic
+sprite 2 720 80 500 500 Square Square,Basic
+sprite 3 1360 80 500 500 Square Square,Basic
+sprite 4 2000 80 500 500 Triangle Triangle,Basic
+sprite 5 2640 80 500 500 Triangle Triangle,Basic
+sprite 6 3280 80 500 500 Triangle Triangle,Basic
+sprite 7 3920 80 250 500 Half Half,Basic
+sprite 8 4320 80 250 500 Half Half,Basic
+sprite 9 4720 80 250 500 Half Half,Basic
+sprite 10 80 720 500 500 Square Square,Basic,Outline
+sprite 11 720 720 500 500 Square Square,Basic,Outline
+sprite 12 1360 720 500 500 Square Square,Basic,Outline
+sprite 13 2000 720 500 500 Triangle Triangle,Basic,Outline
+sprite 14 2640 720 500 500 Triangle Triangle,Basic,Outline
+sprite 15 3280 720 500 500 Triangle Triangle,Basic,Outline
+sprite 16 3920 720 250 500 Half Half,Basic,Outline
+sprite 17 4320 720 250 500 Half Half,Basic,Outline
+sprite 18 4720 720 250 500 Half Half,Basic,Outline
+sprite 19 80 1600 500 500 Square Square,Decor,Checkered
+sprite 20 720 1600 500 500 Square Square,Decor,Checkered
+sprite 21 1360 1600 500 500 Square Square,Decor,Checkered
+sprite 22 2000 1600 500 500 Triangle Triangle,Decor,Checkered
+sprite 23 2640 1600 500 500 Triangle Triangle,Decor,Checkered
+sprite 24 3280 1600 500 500 Triangle Triangle,Decor,Checkered
+sprite 25 3920 1600 250 500 Half Half,Decor,Checkered
+sprite 26 4320 1600 250 500 Half Half,Decor,Checkered
+sprite 27 4720 1600 250 500 Half Half,Decor,Checkered
+sprite 28 80 2240 500 500 Square Square,Decor,Outline,Checkered
+sprite 29 720 2240 500 500 Square Square,Decor,Outline,Checkered
+sprite 30 1360 2240 500 500 Square Square,Decor,Outline,Checkered
+sprite 31 2000 2240 500 500 Triangle Triangle,Decor,Outline,Checkered
+sprite 32 2640 2240 500 500 Triangle Triangle,Decor,Outline,Checkered
+sprite 33 3280 2240 500 500 Triangle Triangle,Decor,Outline,Checkered
+sprite 34 3920 2240 250 500 Half Half,Decor,Outline,Checkered
+sprite 35 4320 2240 250 500 Half Half,Decor,Outline,Checkered
+sprite 36 4720 2240 250 500 Half Half,Decor,Outline,Checkered
+sprite 37 80 2880 500 500 Square Square,Decor,Brick
+sprite 38 720 2880 500 500 Square Square,Decor,Brick
+sprite 39 1360 2880 500 500 Square Square,Decor,Brick
+sprite 40 2000 2880 500 500 Triangle Triangle,Decor,Brick
+sprite 41 2640 2880 500 500 Triangle Triangle,Decor,Brick
+sprite 42 3280 2880 500 500 Triangle Triangle,Decor,Brick
+sprite 43 3920 2880 250 500 Half Half,Decor,Brick
+sprite 44 4320 2880 250 500 Half Half,Decor,Brick
+sprite 45 4720 2880 250 500 Half Half,Decor,Brick
+sprite 46 80 3520 500 500 Square Square,Decor,Outline,Brick
+sprite 47 720 3520 500 500 Square Square,Decor,Outline,Brick
+sprite 48 1360 3520 500 500 Square Square,Decor,Outline,Brick
+sprite 49 2000 3520 500 500 Triangle Triangle,Decor,Outline,Brick
+sprite 50 2640 3520 500 500 Triangle Triangle,Decor,Outline,Brick
+sprite 51 3280 3520 500 500 Triangle Triangle,Decor,Outline,Brick
+sprite 52 3920 3520 250 500 Half Half,Decor,Outline,Brick
+sprite 53 4320 3520 250 500 Half Half,Decor,Outline,Brick
+sprite 54 4720 3520 250 500 Half Half,Decor,Outline,Brick
+sprite 55 80 4240 400 400 Square Basic,Parts,Square
+sprite 56 560 4240 300 300 Square Basic,Parts,Square
+sprite 57 560 4640 200 200 Square Basic,Parts,Square
+sprite 58 960 4240 150 150 Square Basic,Parts,Square
+sprite 59 960 4480 100 100 Square Basic,Parts,Square
+sprite 60 960 4640 75 75 Square Basic,Parts,Square
+sprite 61 960 4800 50 50 Square Basic,Parts,Square
+sprite 62 1280 4240 500 50 Line Basic,Parts
+sprite 63 1280 4400 500 50 Line Basic,Parts
+sprite 64 1280 4560 250 50 Line Basic,Parts
+sprite 65 1920 4240 500 500 Triangle Basic,Parts,Triangle
+sprite 66 2560 4240 500 500 Triangle Basic,Parts,Triangle
+sprite 67 3200 4240 250 500 Triangle Basic,Parts,Triangle
+sprite 68 3600 4240 500 500 Triangle Basic,Parts,Triangle
+sprite 69 4320 4240 250 250 Other Symbols
+sprite 70 4640 4240 250 250 Other Symbols
+sprite 71 4320 4640 250 250 Other Symbols
+sprite 72 4640 4640 250 250 Other Symbols
